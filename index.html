@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>পুতুল Party · Party dresses for little dolls</title>
+  <meta name="description" content="Putul Party (পুতুল Party): baby girls' party dresses, festive sets and gowns in Dhaka. Cash on delivery all over Bangladesh, bKash payment, easy size exchange." />
+  <meta name="theme-color" content="#D6336C" />
+  <meta property="og:title" content="পুতুল Party · Party dresses for little dolls" />
+  <meta property="og:description" content="Baby girls' party dresses in Dhaka. Cash on delivery & bKash." />
+  <meta property="og:image" content="images/logo.png" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+
+  <header class="topbar">
+    <div class="announce" id="announce"></div>
+    <div class="nav wrap">
+      <a href="#/" class="brand" aria-label="Putul Party home">
+        <img src="images/logo-small.webp" alt="" width="52" height="52" />
+        <span class="brand-name">পুতুল <b>Party</b></span>
+      </a>
+      <nav class="links" id="desktopNav" aria-label="Main"></nav>
+      <div class="actions">
+        <button class="lang" id="langBtn" aria-label="Switch language">বাংলা</button>
+        <a href="#/wishlist" class="icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.5 1.2 4.3 2.4.8-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="count" id="wishCount" hidden>0</span>
+        </a>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1" fill="none"/></svg>
+          <span class="count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <!-- Mobile bottom bar -->
+  <nav class="bottombar" id="bottomNav" aria-label="Quick"></nav>
+
+  <!-- Cart drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true"></aside>
+
+  <!-- Modal (size guide etc.) -->
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
