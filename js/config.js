@@ -11,20 +11,20 @@ window.SHOP = {
   taglineBn: "ছোট্ট পুতুলদের পার্টি ড্রেস",
 
   // Contact — replace with your real numbers (format: 01XXXXXXXXX)
-  phone: "01XXXXXXXXX",
-  whatsapp: "8801XXXXXXXXX",          // country code + number, no "+" or spaces
-  facebook: "https://www.facebook.com/profile.php?id=61597221664019",
+  phone: "01600773455",
+  whatsapp: "8801600773455",          // country code + number, no "+" or spaces
+  facebook: "https://www.facebook.com/people/%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%81%E0%A6%B2-Party/61597221664019/",
   messenger: "https://m.me/61597221664019",
   email: "",                          // optional
   address: "Dhaka, Bangladesh",
 
   // bKash — the number customers send money to
-  bkashNumber: "01XXXXXXXXX",
-  bkashType: "Personal",              // "Personal" -> customers use "Send Money", "Merchant" -> "Payment"
+  bkashNumber: "01913773433",
+  bkashType: "Personal",              // "Personal" -> customers use "Send Money", "Personal" -> "Payment"
 
   // Delivery charges (Taka)
   deliveryInsideDhaka: 70,
-  deliveryOutsideDhaka: 130,
+  deliveryOutsideDhaka: 120,
   freeDeliveryOver: 5000,             // set 0 to turn off free delivery
 
   // For Cash on Delivery outside Dhaka, ask the customer to pay the
